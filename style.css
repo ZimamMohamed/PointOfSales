@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ff7f50, #ffb6c1);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  height: 90vh;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* LEFT SIDE - MENU */
+.menu-section {
+  width: 60%;
+  background: #fff4f2;
+  padding: 20px;
+  overflow-y: scroll;
+}
+
+.menu-section::-webkit-scrollbar {
+  width: 8px;
+}
+
+.menu-section::-webkit-scrollbar-thumb {
+  background: #ff7f50;
+  border-radius: 10px;
+}
+
+.menu-section h1 {
+  color: #ff6347;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.item {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.item img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 10px;
+}
+
+.info h3 {
+  color: #333;
+  font-size: 1.1em;
+}
+
+.info p {
+  color: #ff6347;
+  font-weight: 600;
+}
+
+/* RIGHT SIDE - POS */
+.pos-section {
+  width: 40%;
+  background: #f9f9f9;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pos-section h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.order-list {
+  flex: 1;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  overflow-y: auto;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.total {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+  color: #444;
+}
+
+.btn {
+  background: #ff6347;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e5533c;
+}
+
+/* Popup Animation */
+/* Popup container */
+#popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  width: 250px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: all 0.5s ease;
+  color: white;
+  z-index: 1000;
+}
+
+#popup.show {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+/* Tick icon */
+#popupIcon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+  .menu-section, .pos-section {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.pay-btn {
+  background: #28a745; /* green for payment */
+  margin-top: 10px;
+}
+
+.pay-btn:hover {
+  background: #218838;
+}

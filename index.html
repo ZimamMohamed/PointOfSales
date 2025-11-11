@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Shop POS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- LEFT SIDE - FOOD ITEMS -->
+    <div class="menu-section">
+      <h1>🍴Menu</h1>
+      <div class="menu">
+        
+        <div class="item" onclick="addItem('Idli', 60)">
+          <img src="image/idli.jpeg" alt="Idli">
+          <div class="info"><h3>Idli</h3><p>Rs.60</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Masala Oats Idli', 100)">
+          <img src="image/Masala Oats Idli.jpeg" alt="Masala Oats Idli">
+          <div class="info"><h3>Masala Oats Idli</h3><p>Rs.200</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Ragi Idli', 100)">
+          <img src="image/Ragi Idli.jpeg" alt="Ragi Idli">
+          <div class="info"><h3>Ragi Idli</h3><p>Rs.100</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Thosa', 80)">
+          <img src="image/dhosa.jpeg" alt="Thosa">
+          <div class="info"><h3>Thosa</h3><p>Rs.80</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Cheese Masala Dosa', 100)">
+          <img src="image/Cheese Masala Dosa.jpeg" alt="Cheese Masala Dosa">
+          <div class="info"><h3>Cheese Masala Dosa</h3><p>Rs.180</p></div>
+        </div>
+        
+        <div class="item" onclick="addItem('Gujarati Gotala Dosa', 100)">
+          <img src="image/Gujarati Gotala Dosa.jpeg" alt="Gujarati Gotala Dosa">
+          <div class="info"><h3>Gujarati Gotala Dosa</h3><p>Rs.150</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Barotta', 50)">
+          <img src="image/Parotta (2 pieces).jpeg" alt="Barotta">
+          <div class="info"><h3>Barotta</h3><p>Rs.50</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Egg Parotta', 100)">
+          <img src="image/Egg Veechu Parotta.jpeg" alt="Egg Parotta">
+          <div class="info"><h3>Egg Parotta</h3><p>Rs.100</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Parotta with Fried Chicken', 100)">
+          <img src="image/Kerala Parotta with Fried Chicken.jpeg" alt="Parotta with Fried Chicken">
+          <div class="info"><h3>Parotta with Fried Chicken</h3><p>Rs.400</p></div>
+        </div>
+        
+        <div class="item" onclick="addItem('Chicken Kothu', 40)">
+          <img src="image/Chicken Kothu.jpeg" alt="Chicken Kothu">
+          <div class="info"><h3>Chicken Kothu</h3><p>Rs.400</p></div>
+        </div>
+
+        <div class="item" onclick="addItem('Egg Parotta', 100)">
+          <img src="image/Egg Veechu Parotta.jpeg" alt="Egg Parotta">
+          <div class="info"><h3>Egg Parotta</h3><p>Rs.100</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE - POS SECTION -->
+    <div class="pos-section">
+      <h1>🧾Orders</h1>
+      <div class="order-list" id="orderList"></div>
+      <div class="total" id="total">Total: Rs.0</div>
+      <button class="btn" onclick="clearOrder()">New Order</button>
+      <button id="payNowBtn" class="btn pay-btn" onclick="payNow()">Pay Now</button>
+    </div>
+  </div>
+
+  <!-- Popup animation container -->
+<div id="popup">
+  <span id="popupIcon">✔️</span>
+  <span id="popupMessage"></span>
+</div>
+
+
+  <!-- Click Sound -->
+  <audio id="clickSound" src="sounds/new.wav"></audio>
+
+  <!-- jsPDF Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
